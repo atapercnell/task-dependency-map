@@ -1,0 +1,7 @@
+{
+  "read_config": [],
+  "fetch_accounts": ["read_config"],
+  "prepare_request": ["read_config"],
+  "evaluate": ["fetch_accounts", "prepare_request"],
+  "write_report": ["evaluate"]
+}
